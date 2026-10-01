@@ -12,6 +12,8 @@
 
 > **Method caveat.** This was produced in one research session using web search, with roughly 50 targeted queries across insurers, regulators, statistics agencies, company filings and trade press. It is broad but not exhaustive. Numbers marked [V] need a primary-source check before they go in a deck. I have **not** spoken to customers. Section 40's interview programme is how you get evidence that no desk research can provide.
 
+> **UPDATE (same day): Dubai verdict revised.** Further research found **Dubai Law No. 3 of 2026** (building quality and safety). It requires periodic maintenance by licensed engineers, safety certificates, digital building-system enrolment and fines up to AED 1–2m, with about one year to comply. Combined with Law 6/2019 (owners associations must insure whole buildings) and UAE property claims paid rising 52% in 2024, **Dubai becomes the best launch market for the whole-building version of Haven**, provided a founder can be on the ground there. See `HAVEN_FULL_PRODUCT_AND_PLAN.md`, section 3.
+
 ---
 
 ## 1. Executive conclusion
